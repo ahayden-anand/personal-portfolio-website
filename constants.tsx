@@ -3,9 +3,9 @@ import { Project, Experience, SkillCategory, Certification, Education, Achieveme
 
 export const PERSONAL_INFO = {
   name: "Hayden Anand",
-  role: "Computer Science Engineering Student",
-  valueProp: "AI/ML enthusiast and passionate about building intelligent systems and scalable digital solutions. Gaining hands-on experience in web development, machine learning, and problem-solving to create impactful technology.",
-  bio: "Computer Science Engineering student at Karunya Institute of Technology and Sciences with a strong foundation in core CS subjects including programming, data structures, and computer science fundamentals. Currently working as an Intern at Inkflow Creative, gaining hands-on experience in full-stack web development and digital operations. Experienced in building and deploying web applications using modern frameworks, with a focus on maintainable code, performance optimization, and learning through iteration and collaboration.",
+  role: "Transforming Ideas into Intelligent Solutions for Real-World Problems",
+  valueProp: "I build modern full-stack applications and AI-powered solutions that turn ideas into practical digital products. Combining thoughtful user experiences, scalable backend systems, and AI integrations, I focus on building software that solves real-world problems.",
+  bio: "I’m a Software Developer and Computer Science Engineering undergraduate focused on building full-stack applications and AI-powered solutions that solve practical problems.Through industry experience and independent projects, I’ve worked across modern frontend development, backend systems, REST APIs, databases, and AI integrations. I enjoy taking ideas from concept to working products while focusing on clean architecture, maintainable code, and thoughtful user experiences.Currently, I’m expanding my knowledge of AI systems, LLMs, RAG, and scalable software architecture while continuing to build and learn through real-world development.",
   email: "ahayden.anand@gmail.com",
   phone: "+91 6380669179",
   linkedIn: "https://linkedin.com/in/haydenanand",
@@ -16,99 +16,141 @@ export const PERSONAL_INFO = {
 
 export const PROJECTS: Project[] = [
   {
-  id: "1",
-  title: "Personal Portfolio Website",
-  problem: "Developers often struggle to present their skills, projects, and experience in a clear, professional, and easily accessible way across devices.",
-  stack: ["React", "Tailwind CSS", "TypeScript", "JSX"],
-  role: "Frontend Developer",
-  impact: "Built a responsive, mobile-first portfolio to showcase projects, skills, and experience in a visually engaging format. Improved personal brand visibility and provided recruiters with a streamlined way to evaluate work and contact details.",
-  imageUrl: "./assets/project1.png",
-  liveUrl: "https://ahayden-anand.github.io/personal-portfolio-website/",
-  githubUrl: "https://github.com/ahayden-anand/personal-portfolio-website.git"
-},{
-  id: "5",
-  title: "Evochat – AI Chatbot",
-  problem: "Many users struggle to find fast, reliable, and engaging conversational tools that can assist with everyday questions, productivity, and real-time support. Existing chat systems are often rigid, lack intelligence, or fail to provide meaningful interactions.",
-  stack: ["React", "Express.js", "Gemini API"],
-  role: "Personal Project",
-  impact: "Evochat is an intelligent AI-powered chatbot designed to deliver natural, real-time conversations and personalized responses. It enhances user engagement by providing quick assistance, adaptive interactions, and a scalable backend architecture, making digital communication more efficient and intuitive.",
-  githubUrl: "https://github.com/ahayden-anand/evochat-ai.git",
-  imageUrl: "./assets/project5.png",
-}
-,
- {
-  id: "3",
-  title: "Appointment Management System",
-  problem: "Manual appointment scheduling in clinics leads to long wait times, missed appointments, and poor communication between patients and staff.",
-  stack: ["React", "Node.js", "Express.js", "MongoDB"],
-  role: "Team Lead, Backend Developer",
-  impact: "Designed and implemented a full-stack appointment system with real-time status updates and backend validation logic. Built REST APIs to handle concurrent bookings, designed MongoDB schemas for scheduling consistency, and reduced missed appointments through automated notifications and clear status tracking.",
-  imageUrl: "./assets/project3.png",
-  githubUrl: "https://github.com/ahayden-anand/med-core.git"
-},
-{
-  id: "4",
-  title: "Smart Lecture Assitant",
-  problem: "Many learners with disabilities face barriers in accessing lecture content due to non-inclusive design, limited accessibility features, and poor content adaptability, making it difficult to learn independently and effectively.",
-  stack: ["React", "Express.js", "Node.js","Rest API"],
-  role: "Team Lead, Backend Developer",
-  impact: "An accessibility-focused learning assistant designed to support people with disabilities by making lecture content easier to access, understand, and interact with. The platform helps reduce learning barriers through inclusive design, simplified navigation, and assistive features that promote independent and equitable education.",
-  githubUrl: "https://github.com/ahayden-anand/Smart_Lecture_Assistant.git",
-  imageUrl: "./assets/project4.png",
-}
-
-,
- {
-  id: "2",
-  title: "Restaurant landing page UI",
-  problem: "Traditional digital menus lack the high-fidelity branding and interactive feedback required for premium dining.",
-  stack: ["HTML5", "CSS3 (Grid/Flex)", "JavaScript"],
-  role: "Product Designer",
-  impact: "Built a sophisticated, high-performance web interface featuring complex layout transitions and optimized asset loading, ensuring a seamless luxury experience.",
-  imageUrl: "./assets/project2.png",
-  liveUrl: "https://ahayden-anand.github.io/Restaurant-Web-UI/",
-  githubUrl: "https://github.com/ahayden-anand/Restaurant-Web-UI.git"
- }
+    id: "echoverge",
+    title: "EchoVerge AI",
+    problem: "During emergencies, victims may be unable to clearly call for help or communicate their situation, making traditional manual emergency alerts unreliable in critical moments.",
+    stack: ["Python", "Machine Learning", "Audio Analysis", "React", "FastAPI", "REST APIs"],
+    role: "AI & Full-Stack Developer",
+    impact: "Developed an AI-powered distress detection system that analyzes recorded audio patterns for voice tremors, breathing changes, pitch variations, panic signals, and non-verbal distress. The system evaluates potential risk and can automatically alert trusted contacts when an emergency is detected.",
+    treatment: "Featured flagship",
+    imageUrl: "./assets/echo.jpg",
+    category: "AI · Safety Technology",
+    keyCapabilities: ["Audio Intelligence", "Distress Detection", "Automated Alerts"]
+  },
+  {
+    id: "serp-oracle",
+    title: "SERP Oracle",
+    problem: "SEO analysis often requires working across multiple tools and large amounts of keyword and SERP data, making it difficult to quickly identify competition, trends, and actionable opportunities.",
+    stack: ["React", "TypeScript", "Python", "FastAPI", "AI/ML", "REST APIs", "Data Analytics"],
+    role: "Full-Stack Developer",
+    impact: "Built an AI-powered SEO intelligence platform that transforms search data into actionable insights through competition analysis, keyword intelligence, predictive analytics, anomaly detection, interactive dashboards, and AI-assisted recommendations.",
+    treatment: "Featured flagship",
+    imageUrl: "./assets/serp.jpg",
+    category: "Full-Stack · AI",
+    keyCapabilities: ["SEO Intelligence", "Predictive Analytics", "AI Recommendations"]
+  },
+  {
+    id: "lectraai",
+    title: "LectraAI – Smart Lecture Assistant",
+    problem: "Students often struggle to simultaneously listen, take detailed notes, identify important topics, and revisit key information during and after lectures.",
+    stack: ["React", "TypeScript", "Python", "Speech-to-Text", "Gemini AI", "REST APIs"],
+    role: "Full-Stack & AI Developer",
+    impact: "Developed an AI-powered lecture assistant that transforms spoken lectures into structured learning resources through real-time transcription, AI-generated summaries, topic tracking, intelligent Q&A, multilingual translation, and voice-based interactions.",
+    githubUrl: "https://github.com/ahayden-anand/Smart_Lecture_Assistant.git",
+    imageUrl: "./assets/project4.png",
+    treatment: "Featured",
+    category: "AI · Education",
+    keyCapabilities: ["Real-Time Transcription", "AI Summaries", "Voice Interaction"]
+  },
+  {
+    id: "specforge",
+    title: "SpecForge AI – SRS Generator",
+    problem: "Students and beginner developers often struggle to convert project ideas into clear, structured Software Requirements Specification documents, making the early planning stage of software development challenging and time-consuming.",
+    stack: ["React", "TypeScript", "Python", "FastAPI", "Google Gemini AI", "Prompt Engineering"],
+    role: "Full-Stack & AI Developer",
+    impact: "Built an AI-powered developer tool that transforms project ideas into structured SRS documents containing functional and non-functional requirements, user stories, system modules, and other essential specifications.",
+    treatment: "Featured",
+    imageUrl: "./assets/srs.png",
+    category: "AI · Developer Tools",
+    keyCapabilities: ["Requirements Generation", "User Stories", "System Modules"]
+  },
+  {
+    id: "portfolio",
+    title: "Personal Portfolio",
+    problem: "A developer's projects, experience, and technical growth can become fragmented across platforms, making it difficult to present a clear and cohesive professional identity.",
+    stack: ["React", "TypeScript", "Tailwind CSS", "Vite"],
+    role: "Frontend Developer & Designer",
+    impact: "Designed and developed a responsive personal portfolio that brings together projects, industry experience, technical skills, credentials, and achievements in one curated experience, with a focus on accessibility, performance, and visual hierarchy.",
+    imageUrl: "./assets/project1.png",
+    liveUrl: "https://ahayden-anand.github.io/personal-portfolio-website/",
+    githubUrl: "https://github.com/ahayden-anand/personal-portfolio-website.git",
+    treatment: "Other Work"
+  },
+  {
+    id: "medcare",
+    title: "MedCare – Hospital Appointment Booking System",
+    problem: "Traditional appointment scheduling can involve unnecessary delays and manual coordination, making it inconvenient for patients to discover doctors and organize healthcare appointments.",
+    stack: ["React", "Node.js", "Express.js", "MongoDB", "REST APIs"],
+    role: "Full-Stack Developer",
+    impact: "Developed a responsive hospital appointment booking application that enables users to explore healthcare services, discover doctors, and manage appointment scheduling through a streamlined digital interface.",
+    imageUrl: "./assets/project3.png",
+    githubUrl: "https://github.com/ahayden-anand/med-core.git",
+    treatment: "Other Work"
+  },
+  {
+    id: "restaurant-ui",
+    title: "Restaurant Web UI",
+    problem: "Restaurant websites need to present menus, branding, and essential information in a visually engaging experience that remains intuitive across different devices.",
+    stack: ["HTML5", "CSS3", "JavaScript"],
+    role: "Frontend Developer",
+    impact: "Designed and developed a responsive restaurant web interface focused on clean visual presentation, intuitive navigation, structured content, and mobile responsiveness.",
+    imageUrl: "./assets/project2.png",
+    liveUrl: "https://ahayden-anand.github.io/Restaurant-Web-UI/",
+    githubUrl: "https://github.com/ahayden-anand/Restaurant-Web-UI.git",
+    treatment: "Archive"
+  },
+  {
+    id: "devchat",
+    title: "DevChat AI",
+    problem: "Developers need a focused conversational interface for exploring ideas and receiving AI-assisted responses during their workflow.",
+    stack: ["React", "Express.js", "Gemini API"],
+    role: "Full-Stack Developer",
+    impact: "Built an AI-powered chatbot with a React interface and Express backend for natural, real-time conversations and adaptive responses.",
+    imageUrl: "./assets/project5.png",
+    githubUrl: "https://github.com/ahayden-anand/evochat-ai.git",
+    treatment: "Other Work"
+  }
 ];
 
 export const INTERNSHIP_PROJECTS: Project[] = [
   {
-  id: "6",
-  title: "Inkflow Creative",
-  problem: "Client organization struggled with outdated queue management and inconsistent marketing collaterals negatively impacting customer experience and operational efficiency.",
-  stack: ["React", "Node.js", "Express.js", "PostgreSQL", "CSS3"],
-  role: "Project Intern - Inkflow Creative (Sept 2025 - Present)",
-  impact: "Currently working on multiple digital products as a Project Intern at Inkflow Creative, gaining hands-on experience in digital operations and frontend development. Developing responsive, production-optimized solutions that strengthen the organization's digital presence. Implementing modern UI architecture, responsive layouts, and performance optimizations that improve customer engagement.",
-  imageUrl: "./assets/project6.png"
-},
+    id: "6",
+    title: "Inkflow Creative",
+    problem: "Client organization struggled with outdated queue management and inconsistent marketing collaterals negatively impacting customer experience and operational efficiency.",
+    stack: ["React", "Node.js", "Express.js", "PostgreSQL", "CSS3"],
+    role: "Project Intern - Inkflow Creative (Sept 2025 - Present)",
+    impact: "Currently working on multiple digital products as a Project Intern at Inkflow Creative, gaining hands-on experience in digital operations and frontend development. Developing responsive, production-optimized solutions that strengthen the organization's digital presence. Implementing modern UI architecture, responsive layouts, and performance optimizations that improve customer engagement.",
+    imageUrl: "./assets/project6.png"
+  },
   {
-  id: "7",
-  title: "RoboAiQ",
-  problem: "RoboAiQ required a professional digital presence to showcase their robotics platform and educational initiatives focused on empowering future entrepreneurs through innovative technologies.",
-  stack: ["React", "CSS3","Typescript","SEO","Responsive Design","Performance Optimization","N8N Integration","Google workflow"],
-  role: "Project Intern (Paid – Stipend-Based)",
-  impact: "Designed and developed the official website for RoboAiQ as a paid internship project. Implemented SEO best practices, responsive design across all devices, and integrated N8N automation workflows. Successfully strengthened the organization's digital presence and demonstrated ability to deliver production-ready solutions, leading to continued collaboration and future project opportunities.",
-  imageUrl: "./assets/project7.png"
-}
+    id: "7",
+    title: "RoboAiQ",
+    problem: "RoboAiQ required a professional digital presence to showcase their robotics platform and educational initiatives focused on empowering future entrepreneurs through innovative technologies.",
+    stack: ["React", "CSS3", "Typescript", "SEO", "Responsive Design", "Performance Optimization", "N8N Integration", "Google workflow"],
+    role: "Project Intern (Paid – Stipend-Based)",
+    impact: "Designed and developed the official website for RoboAiQ as a paid internship project. Implemented SEO best practices, responsive design across all devices, and integrated N8N automation workflows. Successfully strengthened the organization's digital presence and demonstrated ability to deliver production-ready solutions, leading to continued collaboration and future project opportunities.",
+    imageUrl: "./assets/project7.png"
+  }
 ];
 
 export const SKILLS: SkillCategory[] = [
   {
     title: "Programming Languages",
-    skills: ["C", "Python", "JavaScript", "Java(Fundamentals)"]
+    skills: ["C", "Python", "JavaScript", "TypeScript",]
   },
   {
-    title: "Web & Frameworks",
-    skills: ["React", "Node.js", "Express.js", "HTM!L5", "CSS3", "Tailwind CSS","TypeScript","Bootstrap"]
+    title: "FRONTEND",
+    skills: ["React", "Next.js", "Typescript", "CSS3", "Tailwind CSS"]
   },
   {
-    title: "Tools & Platforms",
-    skills: ["Git", "REST APIs", "MongoDB", "SQL", "VS Code"]
+    title: "BACKEND & DATA",
+    skills: ["FastAPI", "Node.js", "Express.js", "postgreSQL", "MongoDB", "REST API"]
   },
-   {
-    title: "Soft Skills ",
-    skills: ["Public Speaking", "Leadership", "Team-collaboration", "Adaptability"],
-  }
+  {
+    title: "TOOLS & AI",
+    skills: ["VS Code", "Git & GitHub", "Docker", "Gemini API", "Prompt Engineering",]
+  },
+
 
 
 ];
@@ -116,53 +158,79 @@ export const SKILLS: SkillCategory[] = [
 export const EXPERIENCES: Experience[] = [
   {
     id: "e1",
-    company: "Inkflow Creative ",
-    role: "Internship Trainee",
-    period: "2026 – Present",
-    description: [
-      "Internship trainee at Inkflow Creative, gaining hands-on experience in web development and design.",
-      "Currently building the official website for Inkflow Creative",
-      "Collaborating with the team to translate requirements into a production-ready website."
+    company: "WiseDreamerZ",
+    product: "SearchMorph",
+    role: "Software Developer Intern",
+    period: "May 2026 - Present",
+    status: "current",
+    summary: "Building SearchMorph, an SEO intelligence product that integrates search and analytics data into centralized data workflows.",
+    context: [
+
     ],
-    technologies: ["CSS Architecture", "Performance Optimization", "Team Collaboration","Frontend Development"]
-  },
-  {
-    id: "e3",
-    company: "RoboAIQ",
-    role: "Project Intern",
-    period: "2026 – Present",
-    description: [
-      "Project Intern at RoboAIQ, working on AI-driven LMS platform.",
-      "Working as a frontend developer to build interactive and user-friendly interfaces for the platform.",
-      "Gaining hands-on experience with React and modern web development practices."
+    highlights: [
+      { label: "Engineering Integrations", detail: "Working on Google Search Console and Bing Webmaster integrations, including OAuth, token handling, and API connectivity." },
+      { label: "Data Workflows", detail: "Developing ingestion, normalization, and metric-storage workflows for search and analytics data." },
+      { label: "Product Engineering", detail: "Contributing to API development, debugging, testing, and iterative product delivery." },
     ],
-    technologies: ["React", "JavaScript", "UI/UX Design", "Frontend Development"]
+    coreStack: ["Python", "FastAPI", "PostgreSQL", "Docker", "Git"],
+    description: [
+      "Contributing to backend development and integration workflows for an SEO data and intelligence platform.",
+      "Working on Google Search Console and Bing Webmaster integrations, including OAuth, token handling, and API connectivity.",
+      "Developing and improving data ingestion, normalization, and metric storage workflows.",
+      "Contributing to API development, debugging, testing, and iterative product improvements.",
+    ],
+    technologies: ["Python", "FastAPI", "PostgreSQL", "REST APIs", "OAuth", "Google Search Console API", "Bing Webmaster API", "Docker", "Git"],
   },
   {
     id: "e2",
-    company: "Build Club – Karunya University",
-    role: "Member",
-    period: "2025",
-    description: [
-      "Active member of a technical student community, participating in workshops, peer learning sessions, and collaborative projects.",
-      "Working on rapid prototyping and experimentation to improve problem-solving and technical development skills.",
-      "Contributing to a culture of peer-to-peer technical knowledge sharing."
-    ],
-    technologies: ["Product Thinking", "Peer Mentorship", "Technical Innovation"]
-  },
-   {
-    id: "e3",
-    company: "IT Hub",
-    role: "IT Hub Trainee",
-    period: "2025",
-    description: [
-      "Trained with technologies and tools to enhance technical skills and industry readiness.  ",
-      "Contributor to the EduHub portal, focusing on optimizing the student experience through technical implementation.",
-      "Collaborating on live projects to bridge the gap between academic theory and production-grade software."
-    ],
-    technologies: ["React", "Typescript", "Git","Node.js","Express.js","MongoDB"]
-  },
+    company: "RoboAIQ",
+    product: "Official Company Website",
+    role: "Web Development Intern",
+    period: "Jan 2026 - Feb 2026",
+    status: "completed",
+    summary: "Developed RoboAIQ's official company website, translating real business requirements into a responsive, production-facing web experience.",
+    context: [
 
+    ],
+    highlights: [
+      { label: "Product Delivery", detail: "Developed responsive interfaces and reusable frontend components for RoboAIQ's official company website." },
+      { label: "Business to Software", detail: "Translated real company requirements and designs into functional, responsive web experiences." },
+      { label: "Delivery & Quality", detail: "Contributed to feature implementation, debugging, UI refinement, performance optimization, and final delivery." },
+    ],
+    coreStack: ["React", "TypeScript", "Tailwind CSS", "Next.js", "Git"],
+    recognition: "Performance Excellence Award for professional-grade web development delivery.",
+    description: [
+      "Developed and contributed to the official RoboAIQ website, focusing on responsive, user-friendly interfaces and reusable frontend components.",
+      "Translated company requirements and designs into functional web pages with consistent UI and responsive behavior across devices.",
+      "Worked on feature implementation, debugging, UI refinement, and performance optimization as part of the website development and delivery process.",
+      "Recognised with a Performance Excellence Award for performance and contribution during the Web Development internship.",
+    ],
+    technologies: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Git"],
+  },
+  {
+    id: "e3",
+    company: "Inkflow Creative",
+    role: "Full-Stack & AI Developer",
+    period: "2026 -  PART-TIME",
+    status: "part-time",
+    summary: "Building full-stack and AI-powered products in a startup environment, contributing from product requirements and technical planning through implementation and delivery.",
+    context: [
+
+    ],
+    highlights: [
+      { label: "Full-Stack Engineering", detail: "Developing end-to-end functionality across frontend, backend, APIs, and database systems." },
+      { label: "AI Integration", detail: "Building and integrating AI-powered capabilities based on real product and client requirements." },
+      { label: "Product Delivery", detail: "Collaborating on technical decisions, implementation, debugging, optimization, and iterative product delivery." },
+    ],
+    coreStack: ["React", "Next.js", "TypeScript", "Node.js", "PostgreSQL"],
+    description: [
+      "Developing end-to-end product features across frontend, backend, APIs, and database systems.",
+      "Building and integrating AI-powered capabilities based on real product and client requirements.",
+      "Collaborating closely with the startup team on product decisions, technical implementation, and iterative development.",
+      "Contributing to debugging, optimization, and delivery of reliable, user-focused applications.",
+    ],
+    technologies: ["React", "Next.js", "TypeScript", "Node.js", "Express.js", "PostgreSQL", "AI Integration"],
+  },
 ];
 
 export const EDUCATION: Education[] = [
@@ -171,84 +239,181 @@ export const EDUCATION: Education[] = [
     institution: "Karunya Institute of Technology and Sciences",
     degree: "B.Tech – Computer Science Engineering",
     period: "2025 – 2029",
-    details: "Building strong foundations in Programming (C, Java), Data Structures, Computer Organization, Web Development, and problem-solving."
+    details: "Building a strong foundation in data structures, algorithms, software engineering, databases, web technologies, and core computer science concepts."
   },
   {
     id: "edu2",
     institution: "Kendriya Vidyalaya",
     degree: "Senior Secondary – Bio-Maths",
-    period: "2013 – 2025",
-    details: "Completed 12 years of disciplined schooling with Biology and Mathematics, developing analytical thinking, scientific reasoning, and adaptability."
+    period: "Completed 2025",
+    details: "Built a multidisciplinary foundation in Mathematics and Science before transitioning into Computer Science and software development.",
   }
 ];
 
 export const CERTIFICATIONS: Certification[] = [
-  { 
-    name: "Web Development Fundamentals", 
-    issuer: "IBM Professional Services", 
+  {
+    id: "oracle-ai-foundations",
+    name: "Oracle Cloud Infrastructure 2025 AI Foundations Associate",
+    issuer: "Oracle",
+    issuerShort: "ORACLE",
     date: "2025",
+    issuedDate: "October 2025",
+    category: "AI",
+    skills: ["AI", "Cloud", "OCI", "Foundations"],
+    imageUrl: "./assets/oracle.png",
+    link: "https://catalog-education.oracle.com/ords/certview/sharebadge?id=8D75393FE3A7F8EDA217C12B1B62DE1A66D863B725498B0AE424E6056D4398CD",
+    credentialId: "OCI-AIFA-2025"
+  },
+  {
+    id: "aws-ml-ai",
+    name: "Fundamentals of Machine Learning and Artificial Intelligence",
+    issuer: "Amazon Web Services",
+    issuerShort: "AWS",
+    date: "2025",
+    issuedDate: "2025",
+    imageUrl: "./assets/aws.png",
+    category: "AI",
+    skills: ["Machine Learning", "AI", "AWS", "Cloud"]
+  },
+  {
+    id: "ibm-rag",
+    name: "Retrieval-Augmented Generation (RAG)",
+    issuer: "IBM",
+    issuerShort: "IBM",
+    date: "2025",
+    issuedDate: "2025",
+        imageUrl: "./assets/rag.png",
+
+    category: "AI",
+    skills: ["RAG", "LLM", "Generative AI", "IBM"]
+  },
+  {
+    id: "ibm-ai-fundamentals",
+    name: "Artificial Intelligence Fundamentals",
+    issuer: "IBM",
+    issuerShort: "IBM",
+    date: "2025",
+     imageUrl: "./assets/ai-fund.png",
+
+    issuedDate: "2025",
+    category: "AI",
+    skills: ["AI", "Foundations", "IBM"]
+  },
+  {
+    id: "google-gemini",
+    name: "Gemini Certification for Students",
+    issuer: "Google AI Education",
+    issuerShort: "GOOGLE",
+    date: "2025",
+    issuedDate: "2025",
+    category: "AI",
+    skills: ["Gemini", "Generative AI", "Google"],
+    imageUrl: "./assets/gem.png",
+    link: "https://edu.exceedlms.com/student/award/bjnYzXoWBtqZWxPzZ67J43JH"
+  },
+  {
+    id: "opencv-python",
+    name: "Python for Beginners",
+    issuer: "OpenCV University",
+    issuerShort: "OPENCV",
+    date: "2025",
+    issuedDate: "2025",
+    category: "Development",
+    skills: ["Python", "Programming", "OpenCV"],
+    imageUrl: "./assets/open.png"
+  },
+  {
+    id: "ibm-web-development",
+    name: "Web Development Fundamentals",
+    issuer: "IBM Professional Services",
+    issuerShort: "IBM",
+    date: "2025",
+    issuedDate: "2025",
+    category: "Development",
+    skills: ["Web", "Frontend", "Software", "IBM"],
     imageUrl: "./assets/ibm.png",
-    link: "https://www.credly.com/badges/454a1f52-5182-4313-b2ce-523518d69b9d/public_url" 
+    link: "https://www.credly.com/badges/454a1f52-5182-4313-b2ce-523518d69b9d/public_url",
+    credentialId: "454a1f52-5182-4313-b2ce-523518d69b9d"
   },
-  { 
-    name: "Python for Beginners", 
-    issuer: "OpenCV University", 
+  {
+    id: "cbse-intel-ai",
+    name: "AI Appreciate — AI For All",
+    issuer: "CBSE + Intel",
+    issuerShort: "CBSE · INTEL",
     date: "2025",
-    imageUrl: "./assets/open.png",
-    link: "#"
+    issuedDate: "2025",
+    category: "AI",
+        imageUrl: "./assets/afa.png",
+    skills: ["AI", "Digital Literacy", "Foundations"]
   },
-  { 
-    name: "Programming in C", 
-    issuer: "Infosys Springboard", 
+  {
+    id: "infosys-c",
+    name: "Programming in C",
+    issuer: "Infosys Springboard",
+    issuerShort: "INFOSYS",
     date: "2025",
+    issuedDate: "2025",
+    category: "Development",
+    skills: ["C", "Programming", "Infosys"],
     imageUrl: "./assets/infosys.png",
     link: "https://infyspringboard.onwingspan.com"
   },
-  { 
-    name: "Gemini Certified Student", 
-    issuer: "Google AI Education", 
+  {
+    id: "google-gemini-art-forge",
+    name: "Gemini Art Forge",
+    issuer: "Google Student Ambassador Program",
+    issuerShort: "GOOGLE",
     date: "2025",
+    issuedDate: "2025",
+    category: "AI",
     imageUrl: "./assets/gemini.png",
-    link: "https://edu.exceedlms.com/student/award/bjnYzXoWBtqZWxPzZ67J43JH"
-  },
-  { 
-    name: "Google Cloud Fundamentals", 
-    issuer: "Google Cloud", 
-    date: "2025",
-    imageUrl: "./assets/google_cloud.png"
-  },
-  { 
-    name: "K12 Certification", 
-    issuer: "K12 Education Program", 
-    date: "2025",
-    imageUrl: "./assets/k12.png"
-  },
-  { 
-    name: "Oracle Certified AI Foundation Associate", 
-    issuer: "Oracle", 
-    date: "2025",
-    imageUrl: "./assets/oracle.png",
-    link:"https://catalog-education.oracle.com/ords/certview/sharebadge?id=8D75393FE3A7F8EDA217C12B1B62DE1A66D863B725498B0AE424E6056D4398CD"
-  },
-   { 
-    name: "HTML, CSS, and JavaScript", 
-    issuer: "Cisco Networking Academy", 
-    date: "2025",
-    imageUrl: "./assets/cisco.png"
+    skills: ["Gemini", "Generative AI", "Creative AI"]
   }
 ];
 
 export const ACHIEVEMENTS: Achievement[] = [
   {
-    id: "a1",
-    title: "RoboAiQ Project Internship - Stipend Award",
-    organization: "RoboAiQ",
+    id: "roboaiq-recognition",
+    title: "Performance Excellence Award",
+    organization: "RoboAIQ",
     date: "2026",
-    description: "Successfully completed a paid internship project as a web developer, delivering a production-ready website for RoboAiQ with SEO optimization, responsive design, and N8N workflow integration.",
-    highlight: "Earned competitive stipend for professional-grade work on robotics education platform",
-    certificateUrl: "./assets/award.png"
+    type: "Professional Recognition",
+    featured: false,
+    achievementLabel: "₹10,000 Performance Excellence Award",
+    description: "Recognised with a ₹10,000 Performance Excellence Award for delivering a production-ready website during the Web Development internship at RoboAIQ.",
+    highlight: "₹10,000 cash award for professional-grade web development delivery",
+    skills: ["Web Development", "Professional"],
+    certificateUrl: "./assets/roboaiq_certificate.png",
+    certificateUrls: ["./assets/aw-1.jpg",],
   },
-
+  {
+    id: "aurelion-hackathon",
+    title: "Aurelion AI Hackathon",
+    organization: "Aurelion AI",
+    date: "2026",
+    type: "Hackathon",
+    featured: true,
+    achievementLabel: "Top 12 out of 300+ teams · 600+ students",
+    description: "Ranked in the Top 12 out of 300+ competing teams (600+ students) at the Aurelion AI Hackathon — a competitive innovation challenge focused on applied artificial intelligence.",
+    highlight: "Top 12 / 300+ teams",
+    editorialStat: "12",
+    editorialStatLabel: "Top 12 Finalist",
+    skills: ["AI", "Innovation", "Hackathon"],
+    certificateUrls: ["./assets/ar-1.jpg","./assets/ar-3.jpg"],
+  },
+  {
+    id: "g-hackathon",
+    title: "G Hackathon",
+    organization: "G Hackathon",
+    date: "2026",
+    type: "Hackathon",
+    featured: false,
+    achievementLabel: "Participant — Innovation Hackathon",
+    description: "Participated in the G Hackathon, contributing to a collaborative development challenge focused on building innovative software solutions.",
+    skills: ["Hackathon", "Innovation", "Software Development"],
+    certificateUrls: ["./assets/google_cloud.png",]
+  },
+  
 ];
 
 
