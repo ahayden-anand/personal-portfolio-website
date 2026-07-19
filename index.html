@@ -45,6 +45,41 @@
       .dark .glass {
         background: rgba(0, 0, 0, 0.4);
       }
+
+      /* ── Hero entrance animations ── */
+      @keyframes heroFadeUp {
+        from { opacity: 0; transform: translateY(14px); }
+        to   { opacity: 1; transform: translateY(0);    }
+      }
+      @keyframes heroFadeIn {
+        from { opacity: 0; }
+        to   { opacity: 1; }
+      }
+
+      .hero-animate {
+        animation: heroFadeUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+      }
+      .hero-fade {
+        animation: heroFadeIn 0.55s ease both;
+      }
+
+      /* stagger delays */
+      .hero-d1  { animation-delay: 0.05s; }
+      .hero-d2  { animation-delay: 0.14s; }
+      .hero-d3  { animation-delay: 0.22s; }
+      .hero-d4  { animation-delay: 0.30s; }
+      .hero-d5  { animation-delay: 0.38s; }
+      .hero-d6  { animation-delay: 0.46s; }
+      .hero-d7  { animation-delay: 0.54s; }
+
+      /* honour reduced-motion */
+      @media (prefers-reduced-motion: reduce) {
+        .hero-animate, .hero-fade {
+          animation: none;
+          opacity: 1;
+          transform: none;
+        }
+      }
     </style>
 
 <link rel="stylesheet" href="/index.css">
@@ -58,7 +93,7 @@
   }
 }
 </script>
-  <script type="module" crossorigin src="/personal-portfolio-website/assets/index-kJwUex4h.js"></script>
+  <script type="module" crossorigin src="/personal-portfolio-website/assets/index-CvG7IzBq.js"></script>
 </head>
 <body class="bg-zinc-50 dark:bg-zinc-950 text-zinc-900 dark:text-zinc-100 transition-colors duration-300">
     <div id="root"></div>
