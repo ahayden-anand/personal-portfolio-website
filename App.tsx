@@ -1,7 +1,6 @@
 
 import React, { useState, useEffect, useRef } from 'react';
 import { ThemeToggle } from './components/ThemeToggle';
-import { AIAssistant } from './components/AIAssistant';
 import CredentialRegistry from './components/CredentialRegistry';
 import SelectedWork from './components/SelectedWork';
 import AchievementLedger from './components/AchievementLedger';
@@ -755,8 +754,6 @@ const App: React.FC = () => {
           </div>
         </div>
       )}
-      {/* AI Chat Assistant */}
-      <AIAssistant />
     </div>
   );
 };
